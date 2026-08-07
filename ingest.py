@@ -9,7 +9,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 loader = TextLoader(
-    r"C:\Users\esjayha\OneDrive - Ericsson\Desktop\Agentic Langchain\Practice_v1\text.txt"
+    r"Practice_v1\text.txt"
 )
 
 docs = loader.load()
